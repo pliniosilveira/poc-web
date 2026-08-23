@@ -1,0 +1,21 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+dist/
+build/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Local data caches -- bulk card data is large and regenerable
+data/
+*.sqlite
+*.sqlite3
+*.db
+
+# Personal context: collection and pod profiles are yours, not the repo's
+config/collection.*
+
+# transfer artifact from the Cowork session -- safe to delete
+.src.tar.gz

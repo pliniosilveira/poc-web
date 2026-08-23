@@ -106,5 +106,3 @@ property of Wizards of the Coast. ©Wizards of the Coast LLC.
 ## Licence
 
 MIT
-# poc-web
-Proof-of-concept static site served via GitHub Pages
